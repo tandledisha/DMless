@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dmless - Candidate Test</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="main-nav">
+    <div class="nav-logo">dmless</div>
+    <div class="nav-links">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="create-hiring.html">Create Link</a>
+        <a href="home.html">Home</a>
+        <button onclick="logout()" class="nav-logout">Logout</button>
+    </div>
+</nav>
+    
+    
+    <div class="container">
+        <div class="test-card">
+            <div id="jobInfo" class="job-info"></div>
+            
+            <form id="testForm">
+                <div class="form-group">
+                    <label for="candidateName">Your Name</label>
+                    <input type="text" id="candidateName" placeholder="Enter your full name" required>
+                </div>
+                
+                <div id="questionsContainer" class="questions-container"></div>
+                
+                <button type="submit" class="btn-primary">Submit Test</button>
+            </form>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

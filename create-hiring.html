@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>dmless - Create Hiring Link</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="main-nav">
+    <div class="nav-logo">dmless</div>
+    <div class="nav-links">
+        <a href="dashboard.html">Dashboard</a>
+        <button onclick="logout()" class="nav-logout">Logout</button>
+    </div>
+</nav>
+
+<!-- MAIN CONTAINER -->
+<div class="form-wrapper">
+
+    <h2>Create Hiring Link</h2>
+
+    <!-- FORM START -->
+    <form id="hiringForm">
+
+        <div class="job-section">
+            <input 
+                type="text" 
+                id="jobRole" 
+                placeholder="Job Role (e.g. Frontend Intern)" 
+                required
+            >
+
+            <textarea 
+                id="jobDescription" 
+                placeholder="Enter Job Description..." 
+                required
+            ></textarea>
+        </div>
+
+        <h3>MCQ Questions (5 Required)</h3>
+
+        <!-- MCQ AUTO GENERATED HERE -->
+        <div id="mcqContainer"></div>
+
+        <button type="submit" class="btn-primary full-btn">
+            Create Hiring Link
+        </button>
+
+    </form>
+    <!-- FORM END -->
+
+
+    <!-- LINK RESULT -->
+    <div id="linkContainer" class="link-card" style="display:none;">
+        <h4>Your Hiring Link</h4>
+
+        <div id="hiringLink"></div>
+
+        <button onclick="copyLink()" class="btn-secondary">
+            Copy Link
+        </button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

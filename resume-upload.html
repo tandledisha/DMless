@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dmless - Upload Resume</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">dmless</div>
+    </nav>
+    
+    <div class="container">
+        <div class="upload-card">
+            <div class="success-icon">✓</div>
+            <h2>Congratulations! You are shortlisted!</h2>
+            <p>Please upload your resume to complete the application.</p>
+            
+            <form id="resumeForm">
+                <div class="form-group">
+                    <label for="resume">Upload Resume (PDF only)</label>
+                    <input type="file" id="resume" accept=".pdf" required>
+                </div>
+                
+                <button type="submit" class="btn-primary">Upload & Continue</button>
+            </form>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

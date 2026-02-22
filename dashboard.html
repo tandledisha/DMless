@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dmless - Recruiter Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="main-nav">
+    <div class="nav-logo">dmless</div>
+    <div class="nav-links">
+        <a href="home.html">Home</a>
+        <button onclick="logout()" class="nav-logout">Logout</button>
+    </div>
+</nav>
+    
+    <div class="dashboard-container">
+        <div class="dashboard-header">
+            <h2>Recruiter Dashboard</h2>
+            <button onclick="location.href='create-hiring.html'" class="btn-primary">Create Hiring Link</button>
+        </div>
+        
+        <div class="stats-grid">
+    <div class="stat-card">
+        <h3>Total Applications</h3>
+        <p id="totalApplied">0</p>
+    </div>
+    <div class="stat-card">
+        <h3>Knocked Out</h3>
+        <p id="knockedOut">0</p>
+    </div>
+    <div class="stat-card">
+        <h3>Shortlisted</h3>
+        <p id="shortlisted">0</p>
+    </div>
+    <div class="stat-card">
+        <h3>Conversion Rate</h3>
+        <p id="conversionRate">0%</p>
+    </div>
+</div>
+        
+        <div class="candidates-section">
+            <h3>Candidates List</h3>
+            <div class="table-container">
+                <table id="candidatesTable">
+                    <thead>
+                        <tr>
+                            <th>Candidate Name</th>
+                            <th>Job Role</th>
+                            <th>Status</th>
+                            <th>Resume</th>
+                        </tr>
+                    </thead>
+                    <tbody id="candidatesList"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <div style="margin-top:3rem;">
+    <canvas id="hiringChart"></canvas>
+</div>
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</body>
+</html>
